@@ -1,0 +1,1 @@
+TTS Lite is a lightweight agent. By using more fine-grained decomposition to ease the burden on system prompts, it minimizes the demands placed on the model. Its Rust-based backend better unleashes hardware compute and ensures memory safety.
